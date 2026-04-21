@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoreFiles - High-Tech Storage & Gallery</title>
+  <meta name="description" content="High-tech storage, cutting-edge technology, and curated digital experiences.">
+  <meta property="og:title" content="CoreFiles - High-Tech Storage & Gallery">
+  <meta property="og:description" content="High-tech storage, cutting-edge technology, and curated digital experiences.">
+  <meta property="og:url" content="https://corefiles.github.io">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <img src="static/logo.svg" alt="CoreFiles" class="nav-logo-icon">
+      <span>Core<span class="accent">Files</span></span>
+    </a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">&bull; GEEK Storage &bull;</p>
+      <h1 class="hero-title">Core<span class="accent">Files</span></h1>
+      <p class="hero-desc">Tentativa de fazer um site GEEK.</p>
+    </div>
+    <div class="scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- Cards Section -->
+  <section id="cards">
+    <div class="cards-grid" id="cards-grid">
+
+      <!-- Card: Star Wars HQ -->
+      <a href="https://corefiles.github.io/StarWarsHQ/" target="_blank" rel="noopener noreferrer" class="card">
+        <div class="card-image">
+          <img src="static/starwars-card.webp" alt="Star Wars HQ" loading="lazy">
+          <span class="card-badge available">Incompleto</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">StarWars HQs</h3>
+          <p class="card-desc">Alguns HQs Canon e Legacy de Star Wars.</p>
+        </div>
+      </a>
+
+
+    <!-- Card: Star Wars Movies -->
+      <a href="https://corefiles.github.io/StarWarsMovies/" target="_blank" rel="noopener noreferrer" class="card">
+        <div class="card-image">
+          <img src="static/star-wars-films.jpg" alt="Star Wars HQ" loading="lazy">
+          <span class="card-badge available">Incompleto</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">StarWars Movies</h3>
+          <p class="card-desc">Alguns Filmes Canon de Star Wars.</p>
+        </div>
+      </a>
+      <!--
+        ADICIONE NOVOS CARDS AQUI:
+        Copie o template abaixo e cole dentro de #cards-grid
+
+        <a href="SEU-LINK" target="_blank" rel="noopener noreferrer" class="card">
+          <div class="card-image">
+            <img src="SUA-IMAGEM.png" alt="TITULO" loading="lazy">
+            <span class="card-badge available">Available</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Titulo</h3>
+            <p class="card-desc">Descricao do modulo.</p>
+          </div>
+        </a>
+
+        Para cards "Coming Soon", use:
+            <span class="card-badge soon">Coming Soon</span>
+        E troque <a> por <div class="card">
+      -->
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <a href="https://github.com/CoreFiles" target="_blank" rel="noopener noreferrer" class="footer-logo">
+      <img src="static/logo.svg" alt="CoreFiles" class="footer-logo-icon">
+      <span>Core<span class="accent">Files</span></span>
+    </a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="static/script.js"></script>
+</body>
+</html>
